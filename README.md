@@ -6,16 +6,12 @@
 
 This repository hosts the LabsByNateJ portfolio on GitHub Pages. It documents hands-on enterprise endpoint management, vulnerability assessment, remediation, security compliance and supporting Windows/Azure infrastructure.
 
-## Current project roadmap
+## Current projects
 
 | Project | Status |
 |---|---|
 | Enterprise Vulnerability Management & Remediation | In progress · baseline scan launched |
 | Microsoft Intune & Windows Endpoint Management | In progress · enrollment and compliance validated |
-| Enterprise MECM/SCCM & Patch Management | Planned · server repurposing pending |
-| Microsoft Defender & Endpoint Security | Planned · compliance checks established; EDR onboarding pending |
-| Enterprise Mobile Device Management | Planned · Android test device available; iPhone pending |
-| Enterprise Identity & Endpoint Access Security | Planned · separate from current MDM-only enrollment |
 
 Read the [sanitized lab progress record](https://labsbynatej.com/endpoint-security-lab.html) for completed milestones, pending validation and official technical references. Earlier Azure and infrastructure projects remain available on the website.
 
