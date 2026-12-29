@@ -1,77 +1,38 @@
-# labsbynatej.github.io
-Cloud, security, and enterprise IT portfolio for LabsByNateJ.
-
 # LabsByNateJ
 
-**Cloud & Security | Hands-On Projects**
+**Endpoint Engineering & Vulnerability Management | Technical Portfolio**
 
-[Website](https://labsbynatej.com) | [GitHub](https://github.com/LabsByNateJ) | [LinkedIn](https://www.linkedin.com/in/natejumriyani/)
+[Website](https://labsbynatej.com) · [Projects](https://labsbynatej.com/projects.html) · [GitHub](https://github.com/LabsByNateJ) · [LinkedIn](https://www.linkedin.com/in/natejumriyani/)
 
-## About This Website
+This repository hosts the LabsByNateJ portfolio on GitHub Pages. It documents hands-on enterprise endpoint management, vulnerability assessment, remediation, security compliance and supporting Windows/Azure infrastructure.
 
-Hi, I'm Nafee, but I go by Nate.
+## Current project roadmap
 
-I created LabsByNateJ to share my hands-on IT projects, document what I'm learning, and continue building my skills in cloud engineering and security.
-
-I have over six years of experience in IT, including working with Azure, system administration, and security.
-
-My goal with this website is simple: build projects, document the process, and share what I've learned along the way.
-
-## What You'll Find Here
-
-- **Projects:** Hands-on labs and projects I've worked on or am currently building.
-- **Guides:** Notes, walkthroughs, and documentation from my learning experience.
-- **Certifications:** Certifications I've earned throughout my IT career.
-- **Resume:** A public version of my resume with personal information removed.
-- **Contact:** A way to reach out for professional opportunities, questions, or networking.
-
-## My Technical Background
-
-Here are some of the technologies and tools I've worked with professionally or through hands-on labs.
-
-## Technical Background
-
-| Area | Technologies |
+| Project | Status |
 |---|---|
-| Cloud | Azure, Virtual Machines, Azure Monitor |
-| Systems Administration | Windows Server, Active Directory |
-| Identity & Access Management | Entra ID, User and Group Administration, RBAC |
-| Security Monitoring | Sentinel, Log Analytics, KQL, Defender |
-| Backup & Recovery | Azure Site Recovery |
-| Automation | PowerShell (Basic Administration and Scripting) |
+| Enterprise Vulnerability Management & Remediation | In progress · baseline scan launched |
+| Microsoft Intune & Windows Endpoint Management | In progress · enrollment and compliance validated |
+| Enterprise MECM/SCCM & Patch Management | Planned · server repurposing pending |
+| Microsoft Defender & Endpoint Security | Planned · compliance checks established; EDR onboarding pending |
+| Enterprise Mobile Device Management | Planned · Android test device available; iPhone pending |
+| Enterprise Identity & Endpoint Access Security | Planned · separate from current MDM-only enrollment |
 
-I'm continuing to strengthen my knowledge in cloud, system administration, and security.
+Read the [sanitized lab progress record](https://labsbynatej.com/endpoint-security-lab.html) for completed milestones, pending validation and official technical references. Earlier Azure and infrastructure projects remain available on the website.
 
-## Projects
+## Site structure
 
-Most of my projects focus on building and managing infrastructure, understanding how different services work together, and applying what I've learned in real environments.
+- `index.html` — Home and technical focus
+- `projects.html` — Project portfolio and search
+- `endpoint-security-lab.html` — Current AFYSystems progress and reference library
+- `notes.html` — Knowledge base
+- `resume.html` — Existing résumé and professional history
 
-I use GitHub to keep my documentation organized, track changes, and share project files.
-
-As I complete new projects, I'll continue adding them to my website and GitHub.
+The AFYSystems working repository is private. Do not publish credentials, tenant identifiers, real infrastructure details or unsanitized assessment evidence. Planned work is not presented as completed.
 
 ## Certifications
 
-- CompTIA A+
-- CompTIA Network+
-- CompTIA Security+
+- CompTIA A+, Network+, Security+
 - Microsoft Azure Fundamentals (AZ-900)
 - Google IT Support Professional Certificate
 
-## Why I Built LabsByNateJ
-
-I wanted a place where I could keep track of my progress and have something to look back on as I continue growing in IT.
-
-Instead of only listing technologies on my resume, I want to show how I've used them through projects, screenshots, and documentation.
-
-I'm also hoping some of the guides and notes I share can be helpful to others who are learning similar technologies.
-
-## Contact
-
-I'm always open to connecting with others in IT, sharing ideas, and discussing professional opportunities.
-
-Feel free to reach out through my [website](https://labsbynatej.com) or connect with me on [LinkedIn](https://www.linkedin.com/in/natejumriyani/).
-
----
-
-**LabsByNateJ — Build. Document. Share.**
+*Build. Validate. Document. Share.*
